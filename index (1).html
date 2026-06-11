@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global S.A | Tecnología e Innovación</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">GLOBAL S.A</div>
+  <div class="menu-toggle" onclick="document.getElementById('menu').classList.toggle('open')">☰</div>
+  <ul id="menu">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#contacto" class="nav-cta">Cotizar</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="inicio">
+  <div>
+    <h1>Impulsamos tu <span>Futuro Digital</span></h1>
+    <p>Soluciones tecnológicas a medida que transforman empresas y aceleran el crecimiento.</p>
+    <div class="hero-btns">
+      <a href="#servicios" class="btn-y">Ver Servicios</a>
+      <a href="#contacto"  class="btn-o">Hablar con un experto</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat r"><b>+120</b><span>Proyectos entregados</span></div>
+  <div class="stat r"><b>98%</b><span>Clientes satisfechos</span></div>
+  <div class="stat r"><b>+8</b><span>Años de experiencia</span></div>
+  <div class="stat r"><b>24/7</b><span>Soporte técnico</span></div>
+</div>
+
+<section class="sec" id="servicios">
+  <span class="sec-tag">Lo que hacemos</span>
+  <h2>Nuestros Servicios</h2>
+  <p class="sub">Soluciones integrales diseñadas para escalar con tu negocio.</p>
+  <div class="cards">
+    <div class="card r"><i>💻</i><h3>Desarrollo de Software</h3><p>Apps web y móviles a medida con las tecnologías más modernas.</p><span class="tag">Web · Mobile · API</span></div>
+    <div class="card r"><i>☁️</i><h3>Infraestructura y Nube</h3><p>Migraciones cloud y DevOps para plataformas rápidas y escalables.</p><span class="tag">AWS · Azure · GCP</span></div>
+    <div class="card r"><i>🛡️</i><h3>Ciberseguridad</h3><p>Auditorías y monitoreo continuo para proteger tus activos digitales.</p><span class="tag">Auditoría · SOC</span></div>
+    <div class="card r"><i>🤖</i><h3>Inteligencia Artificial</h3><p>Automatización inteligente y modelos ML que optimizan tus procesos.</p><span class="tag">ML · NLP · Bots</span></div>
+    <div class="card r"><i>📊</i><h3>Business Intelligence</h3><p>Dashboards en tiempo real para decisiones basadas en datos reales.</p><span class="tag">Power BI · Analytics</span></div>
+    <div class="card r"><i>🎨</i><h3>UX / UI Design</h3><p>Interfaces centradas en el usuario que convierten visitantes en clientes.</p><span class="tag">Figma · Prototipado</span></div>
+  </div>
+</section>
+
+<section class="sec" id="proyectos">
+  <span class="sec-tag">Nuestro trabajo</span>
+  <h2>Proyectos Destacados</h2>
+  <p class="sub">Casos reales donde la tecnología generó resultados concretos.</p>
+  <div class="accordion">
+    <div class="ac-item r">
+      <button class="ac-btn">Plataforma Web Corporativa <span class="arr">▼</span></button>
+      <div class="ac-body"><div class="ac-inner">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900" alt="Plataforma Web">
+        <p>Plataforma web para gestión de clientes y procesos internos con panel administrativo y reportes en tiempo real.</p>
+      </div></div>
+    </div>
+    <div class="ac-item r">
+      <button class="ac-btn">App Móvil Empresarial <span class="arr">▼</span></button>
+      <div class="ac-body"><div class="ac-inner">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900" alt="App Móvil">
+        <p>App multiplataforma iOS y Android con notificaciones push y modo offline para clientes corporativos.</p>
+      </div></div>
+    </div>
+    <div class="ac-item r">
+      <button class="ac-btn">Migración a la Nube <span class="arr">▼</span></button>
+      <div class="ac-body"><div class="ac-inner">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900" alt="Nube">
+        <p>Migración a AWS con microservicios que redujo costos en 40% y mejoró disponibilidad al 99.9%.</p>
+      </div></div>
+    </div>
+    <div class="ac-item r">
+      <button class="ac-btn">Sistema de BI y Analytics <span class="arr">▼</span></button>
+      <div class="ac-body"><div class="ac-inner">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900" alt="Analytics">
+        <p>Plataforma de Business Intelligence con dashboards interactivos y alertas automáticas para decisiones estratégicas.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contacto">
+  <div class="contact-grid">
+    <div class="r">
+      <span class="sec-tag">Hablemos</span>
+      <h2>¿Listo para transformar tu empresa?</h2>
+      <p>Cuéntanos tu proyecto y te respondemos en menos de 24 horas.</p>
+      <div class="detail"><span>📍</span> Bogotá, Colombia</div>
+      <div class="detail"><span>📧</span> contacto@globalsa.com</div>
+      <div class="detail"><span>📞</span> +57 300 000 0000</div>
+    </div>
+    <form class="r" onsubmit="return false">
+      <input type="text"  placeholder="Tu nombre">
+      <input type="email" placeholder="Correo electrónico">
+      <textarea placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+      <button type="submit">Enviar mensaje →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">GLOBAL S.A</div>
+  <div class="f-links">
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <small>© 2026 Global S.A · Tecnología e Innovación</small>
+</footer>
+
+<script>
+// Menú
+document.querySelector('.menu-toggle').onclick = () =>
+  document.getElementById('menu').classList.toggle('open');
+
+// Acordeón
+document.querySelectorAll('.ac-btn').forEach(btn =>
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    document.querySelectorAll('.ac-item').forEach(i => { if(i!==item) i.classList.remove('open'); });
+    item.classList.toggle('open');
+  })
+);
+
+// Scroll reveal
+const obs = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) e.target.classList.add('on'); }), {threshold:.1});
+document.querySelectorAll('.r').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
